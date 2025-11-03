@@ -1,0 +1,12 @@
+El sistema
+debe permitir registrar libros,
+usuarios, realizar préstamos y
+devoluciones, y consultar el
+estado de los libros.
+
+Solución estructurada con POO que facilite la gestión de la biblioteca al permitir un registro ordenado y
+actualizado de libros, usuarios y préstamos, mejorando la eficiencia y el control del negocio:
+➔ Registro de Libros (y su estado)
+➔ Registro de Usuarios
+➔ Registro de Préstamos y devoluciones
+➔ Versión interactiva para usarlo en consola
